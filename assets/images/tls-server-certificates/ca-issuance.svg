@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 632" width="960" height="632"
+     role="img" aria-labelledby="title description">
+  <title id="title">CA 签发流程：从密钥和 CSR 到服务端部署</title>
+  <desc id="description">申请方生成密钥对，将公钥和请求的 SAN 放入 CSR，用本地私钥签名后提交给 CA。CA 独立核验域名控制权，按政策决定证书内容，再用 CA 的签发密钥签名。服务端部署叶证书、中间证书和与叶证书匹配的私钥。申请方私钥不交给 CA。</desc>
+  <rect x=".5" y=".5" width="959" height="631" rx="28" fill="#f5f8fc" stroke="#d5dfed"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+    <text x="44" y="51" fill="#1d4ed8" font-size="21" font-weight="700">证书签发 · 流程示意</text>
+    <text x="44" y="100" fill="#10253e" font-size="40" font-weight="700">从密钥对到上线证书</text>
+
+    <g fill="none" stroke="#53708f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M452 226h54m-11-7 11 7-11 7"/>
+      <path d="M714 312v34m-7-11 7 11 7-11"/>
+      <path d="M508 440h-54m11-7-11 7 11 7"/>
+    </g>
+
+    <g>
+      <rect x="44" y="144" width="400" height="162" rx="18" fill="#fff" stroke="#d5dfed"/>
+      <rect x="66" y="168" width="49" height="39" rx="9" fill="#e8efff"/>
+      <text x="90.5" y="195" text-anchor="middle" fill="#1d4ed8" font-size="23" font-weight="700">01</text>
+      <text x="129" y="196" fill="#10253e" font-size="30" font-weight="700">生成密钥对</text>
+      <g fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="388" cy="181" r="8"/>
+        <path d="M394 187l14 14m-6-6 4-4m0 8 4-4"/>
+      </g>
+      <text x="66" y="248" fill="#334e68" font-size="27">在受控环境生成公钥和私钥</text>
+      <text x="66" y="280" fill="#334e68" font-size="27">私钥由申请方保管</text>
+    </g>
+
+    <g>
+      <rect x="516" y="144" width="400" height="162" rx="18" fill="#fff" stroke="#d5dfed"/>
+      <rect x="538" y="168" width="49" height="39" rx="9" fill="#e8efff"/>
+      <text x="562.5" y="195" text-anchor="middle" fill="#1d4ed8" font-size="23" font-weight="700">02</text>
+      <text x="601" y="196" fill="#10253e" font-size="30" font-weight="700">提交 CSR</text>
+      <g fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M856 170h15l9 9v23h-24z"/>
+        <path d="M871 170v9h9m-18 8h12m-12 7h12"/>
+      </g>
+      <text x="538" y="248" fill="#334e68" font-size="27">包含公钥与申请的 SAN</text>
+      <text x="538" y="280" fill="#334e68" font-size="27">用申请方私钥签署请求</text>
+    </g>
+
+    <g>
+      <rect x="516" y="354" width="400" height="162" rx="18" fill="#fff" stroke="#d5dfed"/>
+      <rect x="538" y="378" width="49" height="39" rx="9" fill="#dcf5ee"/>
+      <text x="562.5" y="405" text-anchor="middle" fill="#0f766e" font-size="23" font-weight="700">03</text>
+      <text x="601" y="406" fill="#10253e" font-size="30" font-weight="700">核验并签发</text>
+      <g fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M868 380l12 5v8c0 9-8 13-12 16-4-3-12-7-12-16v-8z"/>
+        <path d="M862 393l4 4 8-8"/>
+      </g>
+      <text x="538" y="458" fill="#334e68" font-size="27">CA 核验域名控制权</text>
+      <text x="538" y="490" fill="#334e68" font-size="27">用 CA 的签发密钥签名</text>
+    </g>
+
+    <g>
+      <rect x="44" y="354" width="400" height="162" rx="18" fill="#fff" stroke="#d5dfed"/>
+      <rect x="66" y="378" width="49" height="39" rx="9" fill="#dcf5ee"/>
+      <text x="90.5" y="405" text-anchor="middle" fill="#0f766e" font-size="23" font-weight="700">04</text>
+      <text x="129" y="406" fill="#10253e" font-size="30" font-weight="700">部署到服务端</text>
+      <g fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="376" y="381" width="31" height="11" rx="2"/>
+        <rect x="376" y="397" width="31" height="11" rx="2"/>
+        <path d="M383 386.5h1m-1 16h1m10-16h6m-6 16h6"/>
+      </g>
+      <text x="66" y="458" fill="#334e68" font-size="27">叶证书 + 必要的中间证书</text>
+      <text x="66" y="490" fill="#334e68" font-size="27">配对私钥留在受控环境</text>
+    </g>
+
+    <rect x="44" y="548" width="872" height="54" rx="13" fill="#fff3dc"/>
+    <text x="63" y="583" fill="#92400e" font-size="25" font-weight="700">私钥不交给 CA。</text>
+    <text x="276" y="583" fill="#78350f" font-size="24">实际证书的 SAN 以 CA 核验及签发结果为准。</text>
+  </g>
+</svg>

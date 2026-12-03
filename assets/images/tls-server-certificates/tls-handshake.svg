@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="716" viewBox="0 0 960 716" role="img" aria-labelledby="title desc">
+  <title id="title">TLS 1.3 服务端证书握手</title>
+  <desc id="desc">客户端发送 ClientHello，服务端返回 ServerHello，随后发送证书链、私钥持有证明和服务端 Finished。客户端验证后发送自身的 Finished。应用数据随后使用派生的对称密钥双向保护。本图省略了与本主题无关的握手消息。</desc>
+  <rect width="960" height="716" rx="28" fill="#f5f8fc"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#10253e">
+    <text x="48" y="62" font-size="38" font-weight="700">TLS 1.3 服务端证书握手</text>
+    <text x="48" y="106" font-size="25" fill="#435b76">简化示意 · 以服务端证书认证为例</text>
+    <path d="M118 178V647M842 178V647" stroke="#9bb1ca" stroke-width="3" stroke-dasharray="6 7" fill="none"/>
+    <rect x="45" y="131" width="146" height="52" rx="16" fill="#e8efff" stroke="#c5d9f9"/>
+    <rect x="769" y="131" width="146" height="52" rx="16" fill="#e6f3f2" stroke="#badfdc"/>
+    <text x="118" y="166" text-anchor="middle" font-size="29" font-weight="700" fill="#1d4ed8">客户端</text>
+    <text x="842" y="166" text-anchor="middle" font-size="29" font-weight="700" fill="#0f766e">服务端</text>
+
+    <path d="M128 223H832m-13-8 13 8-13 8" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M832 277H128m13-8-13 8 13 8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-size="26" font-weight="700" text-anchor="middle">
+      <rect x="374" y="194" width="212" height="46" rx="11" fill="#fff" stroke="#d5dfed"/>
+      <text x="480" y="226" fill="#1d4ed8">ClientHello</text>
+      <rect x="374" y="248" width="212" height="46" rx="11" fill="#fff" stroke="#d5dfed"/>
+      <text x="480" y="280" fill="#0f766e">ServerHello</text>
+    </g>
+
+    <path d="M832 416H128m13-8-13 8 13 8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="170" y="311" width="620" height="193" rx="18" fill="#fff" stroke="#d5dfed"/>
+    <text x="196" y="351" font-size="27" font-weight="700" fill="#0f766e">服务端发送的认证消息</text>
+    <path d="M196 367H764" stroke="#d5dfed"/>
+    <g font-size="25">
+      <text x="196" y="402" font-weight="700">Certificate</text>
+      <text x="196" y="440" font-weight="700">CertificateVerify</text>
+      <text x="196" y="478" font-weight="700">Finished</text>
+      <text x="467" y="402">传递证书链</text>
+      <text x="467" y="440">证明持有对应私钥</text>
+      <text x="467" y="478">认证本次握手记录</text>
+    </g>
+
+    <path d="M128 547H832m-13-8 13 8-13 8" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="288" y="521" width="384" height="46" rx="11" fill="#fff" stroke="#d5dfed"/>
+    <text x="480" y="552" text-anchor="middle" font-size="25" font-weight="700" fill="#1d4ed8">验证后发送客户端 Finished</text>
+
+    <path d="M128 615H832m-13-8 13 8-13 8M141 607l-13 8 13 8" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="265" y="586" width="430" height="54" rx="14" fill="#e6f3f2" stroke="#badfdc"/>
+    <text x="480" y="622" text-anchor="middle" font-size="28" font-weight="700" fill="#0f766e">应用数据 · 对称认证加密</text>
+
+    <path d="M48 659H912" stroke="#d5dfed"/>
+    <text x="48" y="692" font-size="23" fill="#435b76">图中省略部分握手消息；流量密钥由握手派生。</text>
+  </g>
+</svg>

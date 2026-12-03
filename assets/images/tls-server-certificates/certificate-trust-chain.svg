@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">客户端怎样校验证书信任链</title>
+  <desc id="desc">服务器发送叶证书和必要的中间证书。客户端用签发者公钥逐级核对签名，直到自己信任的根。服务器即使发送根，也不会自动令客户端信任它。客户端还会独立核对访问名称与叶证书 SAN。</desc>
+  <rect width="960" height="640" rx="30" fill="#f5f8fc"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#10253e">
+    <text x="40" y="65" font-size="38" font-weight="700">客户端怎样校验证书信任链</text>
+    <text x="40" y="107" font-size="25" fill="#465c75">接收证书，校验签名，找到客户端已有的信任锚</text>
+
+    <rect x="40" y="138" width="510" height="94" rx="16" fill="#fff" stroke="#d5dfed" stroke-width="2"/>
+    <circle cx="77" cy="174" r="20" fill="#e7efff"/>
+    <text x="77" y="181" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+    <text x="112" y="180" font-size="30" font-weight="700">叶证书</text>
+    <text x="112" y="212" font-size="24" fill="#465c75">载有服务身份和服务端公钥</text>
+
+    <path d="M77 237v36m-7-10 7 10 7-10" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="112" y="264" font-size="23" fill="#1d4ed8">用中间 CA 公钥验证叶证书签名</text>
+
+    <rect x="40" y="282" width="510" height="94" rx="16" fill="#fff" stroke="#d5dfed" stroke-width="2"/>
+    <circle cx="77" cy="318" r="20" fill="#e7efff"/>
+    <text x="77" y="325" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+    <text x="112" y="324" font-size="30" font-weight="700">中间 CA 证书</text>
+    <text x="112" y="356" font-size="24" fill="#465c75">可以有多级；每一级都要核对</text>
+
+    <path d="M77 381v36m-7-10 7 10 7-10" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="112" y="408" font-size="23" fill="#1d4ed8">用可信根公钥核对它签发的中间证书</text>
+
+    <rect x="40" y="426" width="510" height="94" rx="16" fill="#fff" stroke="#8bc8bd" stroke-width="2"/>
+    <circle cx="77" cy="462" r="20" fill="#dcf3ed"/>
+    <text x="77" y="469" font-size="20" font-weight="700" fill="#0f766e" text-anchor="middle">3</text>
+    <text x="112" y="468" font-size="30" font-weight="700">可信根 CA（信任锚）</text>
+    <text x="112" y="500" font-size="24" fill="#465c75">信任来自预置或受控分发</text>
+
+    <path d="M571 154h11v205h-11" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <rect x="603" y="171" width="317" height="153" rx="16" fill="#e7efff"/>
+    <text x="625" y="216" font-size="29" font-weight="700" fill="#1d4ed8">服务端提供</text>
+    <text x="625" y="257" font-size="24">叶证书和必要的中间证书</text>
+    <text x="625" y="291" font-size="24" fill="#465c75">通常不发送根证书</text>
+
+    <path d="M571 439h11v64h-11" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <rect x="603" y="394" width="317" height="126" rx="16" fill="#dcf3ed"/>
+    <text x="625" y="436" font-size="29" font-weight="700" fill="#0f766e">客户端已有</text>
+    <text x="625" y="474" font-size="24">由客户端决定信任哪个根</text>
+    <text x="625" y="505" font-size="21" fill="#465c75">服务器发送的根不会自动受信</text>
+
+    <rect x="40" y="549" width="880" height="54" rx="13" fill="#fff" stroke="#d5dfed"/>
+    <text x="62" y="583" font-size="24" font-weight="700">链可信之后，仍要核对访问名称和叶证书的 SAN。</text>
+  </g>
+</svg>

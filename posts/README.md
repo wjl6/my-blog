@@ -1,6 +1,6 @@
 # 文章分类与主题索引
 
-共 28 篇文章：面试知识 20 篇、学习教程 7 篇、项目实践 1 篇。按元数据的 `category` 和 `topic` 组织，文件及图片原路径保持不变。
+共 29 篇文章：面试知识 20 篇、学习教程 8 篇、项目实践 1 篇。按元数据的 `category` 和 `topic` 组织，文件及图片原路径保持不变。
 
 当前均为 `draft/private`，表示尚未完成技术事实与公开内容复核；日期显示原始记录日期，完整时间保留在各篇元数据中。`updated` 记录本次整理时间，不表示文中步骤已重新执行。
 
@@ -71,6 +71,7 @@ MyBatis-Plus 按技术内容归入后端主题，文件继续保留在原 `inter
 | [AI 文档处理的阶段契约与链路一致性](learning/005-AI%E6%96%87%E6%A1%A3%E5%A4%84%E7%90%86%E7%9A%84%E9%98%B6%E6%AE%B5%E5%A5%91%E7%BA%A6%E4%B8%8E%E9%93%BE%E8%B7%AF%E4%B8%80%E8%87%B4%E6%80%A7.md) | 2026-11-12 | ai / ai, pdf, ocr, data-pipeline, validation |
 | [IMAP 邮件可靠拉取与故障恢复方案](learning/006-IMAP%E9%82%AE%E4%BB%B6%E5%8F%AF%E9%9D%A0%E6%8B%89%E5%8F%96%E4%B8%8E%E6%95%85%E9%9A%9C%E6%81%A2%E5%A4%8D%E6%96%B9%E6%A1%88.md) | 2026-11-16 | backend / imap, email, jakarta-mail, idempotency, message-reliability |
 | [医药行业计算机化系统验证（CSV）：定义、规范与文件写法](learning/007-%E5%8C%BB%E8%8D%AF%E8%A1%8C%E4%B8%9A%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8C%96%E7%B3%BB%E7%BB%9F%E9%AA%8C%E8%AF%81CSV.md) | 2026-11-25 | backend / csv, gxp, gmp, validation, data-integrity |
+| [TLS 服务端证书与 CA 签发：从信任链到故障排查](learning/009-TLS%E6%9C%8D%E5%8A%A1%E7%AB%AF%E8%AF%81%E4%B9%A6%E4%B8%8ECA%E7%AD%BE%E5%8F%91.md) | 2026-12-03 | backend / tls, https, pki, openssl, nginx |
 
 ## 项目实践
 
