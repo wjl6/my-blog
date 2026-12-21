@@ -12,6 +12,9 @@
 
 ## 已整理内容
 
+- [Java record 类学习笔记：从值相等到 Spring Boot 与 MyBatis 映射](notes/backend/002-Java%E8%AE%B0%E5%BD%95%E7%B1%BBrecord%E4%B8%8E%E5%90%8E%E7%AB%AF%E5%AE%9E%E8%B7%B5.md)，通过用户资料、分页和查询投影理解构造校验、浅不可变、JSON 绑定与 Lombok 迁移。
+- [AI 批量输出截断后，怎样只重试缺失项](notes/ai/001-AI%E6%89%B9%E9%87%8F%E8%BE%93%E5%87%BA%E6%88%AA%E6%96%AD%E4%B8%8E%E7%BC%BA%E9%A1%B9%E8%A1%A5%E5%81%BF.md)，用可运行的示例说明如何拆小分片、保留首次有效结果和限制重试次数。
+- [回执扫描为什么会超时？从大字段查询到可靠匹配](../posts/learning/010-%E5%9B%9E%E6%89%A7%E6%89%AB%E6%8F%8F%E8%B6%85%E6%97%B6%E4%B8%8E%E5%A4%A7%E5%AD%97%E6%AE%B5%E6%9F%A5%E8%AF%A2%E4%BC%98%E5%8C%96.md)，从轮询取数、历史回填到重复回执的并发处理。
 - [IMAP 邮件可靠拉取与故障恢复方案](../posts/learning/006-IMAP%E9%82%AE%E4%BB%B6%E5%8F%AF%E9%9D%A0%E6%8B%89%E5%8F%96%E4%B8%8E%E6%95%85%E9%9A%9C%E6%81%A2%E5%A4%8D%E6%96%B9%E6%A1%88.md)：分离发现与完成，处理远端对象、MIME 快照、历史缺口和坏件补偿。
 - [结构化导出的来源映射与校验诊断](notes/backend/001-%E7%BB%93%E6%9E%84%E5%8C%96%E5%AF%BC%E5%87%BA%E7%9A%84%E6%9D%A5%E6%BA%90%E6%98%A0%E5%B0%84%E4%B8%8E%E6%A0%A1%E9%AA%8C%E8%AF%8A%E6%96%AD.md)：将生成文件与输入、模板、字典及校验版本绑定，可靠定位字段并隔离历史和过期诊断。
 - [从 MySQL 锁等待超时排查到 binlog 容量失控](../posts/learning/002-%E4%BB%8EMySQL%E9%94%81%E7%AD%89%E5%BE%85%E8%B6%85%E6%97%B6%E6%8E%92%E6%9F%A5%E5%88%B0binlog%E5%AE%B9%E9%87%8F%E5%A4%B1%E6%8E%A7.md)：围绕锁等待、日志空间与提交状态建立证据链，并给出恢复与防再发方法。
